@@ -6,6 +6,8 @@ A storefront and order management system for a handmade crochet studio in Quetta
 
 [![Cutie’s Craft homepage with a handmade crochet piece in progress](screenshots/craft-desktop-home.jpg)](https://cutiescraft-next.vercel.app)
 
+[Technical case study](https://subhaan077.github.io/craft.html) · [Watch the 30-second walkthrough](https://subhaan077.github.io/craft.html#demo)
+
 ## From a single bookmark to a custom order
 
 A customer can browse the catalog, choose a handmade piece and check delivery costs before signing in. In the example below, a **Rs. 200 bookmark** with **Rs. 250 delivery** brings the cart to **Rs. 450**.
