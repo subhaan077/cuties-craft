@@ -41,7 +41,7 @@ flowchart LR
   Server --> Data[(Supabase / PostgreSQL)]
 ```
 
-**Stack** · Next.js, React, TypeScript, Supabase, Clerk and Vercel.
+**Stack** · Next.js, React, JavaScript, Supabase, Clerk and Vercel.
 
 The storefront keeps browsing open to guests. Signing in connects the cart to an account and gives the customer access to past purchases. The studio uses separate staff controls to manage orders and products.
 
